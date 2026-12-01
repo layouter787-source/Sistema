@@ -24,7 +24,7 @@ private val Navy = Color(0xFF09182D)
 private val Cyan = Color(0xFF63D9FF)
 private val Ice = Color(0xFFDCEEFF)
 private val Subtle = Color(0xFF91ABC8)
-private val Line = Color(0xFF24496B
+private val Line = Color(0xFF24496B)
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
